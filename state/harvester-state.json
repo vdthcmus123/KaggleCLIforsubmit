@@ -91,17 +91,17 @@
       "competition": "rsna-knee-abnormality-detection",
       "execution_mode": "competition-code-score-copy-v3",
       "file_name": "submission.csv",
-      "kernel_ref": "envyy23120093/auto-rsna-knee-abnormality-detection-to-6b420a8ccd",
+      "kernel_ref": "envyy23120093/auto-rsna-knee-abnormality-detection-oh-1483b47545",
       "kernel_version": "1",
-      "message": "AUTO public kernel toghrulaliyev/rsna-knee-dinov3-ensemble-candidate/1 file submission.csv",
+      "message": "AUTO public kernel ohioboy/rsna-knee-multi-submit-ensac/2 file submission.csv",
       "pending_reason": "timed out after 1800s waiting for final scoring",
-      "scan_rank": 20,
+      "scan_rank": 2,
       "scoring_status": "pending",
-      "sha256": "60d612928b1cc9bd78b80bed54e0f1d3a4f9de499325b892daa6e5ddf39f460f",
-      "source_kernel_ref": "toghrulaliyev/rsna-knee-dinov3-ensemble-candidate/1",
-      "source_public_score": 0.922,
-      "submission_ref": 57830709,
-      "submitted_at_utc": "2026-10-31T07:46:13.435776+00:00"
+      "sha256": "6b40e2bc5eebb305667937f41f171399c573038d08cbeede7e2c844980bb33f8",
+      "source_kernel_ref": "ohioboy/rsna-knee-multi-submit-ensac/2",
+      "source_public_score": 0.944,
+      "submission_ref": 60263728,
+      "submitted_at_utc": "2026-12-22T08:07:17.285341+00:00"
     }
   ],
   "rejected_sources": [
@@ -1916,6 +1916,23 @@
       "source_public_score": 0.958,
       "submission_ref": 57796773,
       "submitted_at_utc": "2026-10-30T07:35:51.520120+00:00"
+    },
+    {
+      "competition": "rsna-knee-abnormality-detection",
+      "execution_mode": "competition-code-score-copy-v3",
+      "file_name": "submission.csv",
+      "kernel_ref": "envyy23120093/auto-rsna-knee-abnormality-detection-to-6b420a8ccd",
+      "kernel_version": "1",
+      "message": "AUTO public kernel toghrulaliyev/rsna-knee-dinov3-ensemble-candidate/1 file submission.csv",
+      "public_score": "0.922",
+      "scan_rank": 20,
+      "scored_at_utc": "2026-12-22T07:24:02.184826+00:00",
+      "scoring_status": "complete",
+      "sha256": "60d612928b1cc9bd78b80bed54e0f1d3a4f9de499325b892daa6e5ddf39f460f",
+      "source_kernel_ref": "toghrulaliyev/rsna-knee-dinov3-ensemble-candidate/1",
+      "source_public_score": 0.922,
+      "submission_ref": 57830709,
+      "submitted_at_utc": "2026-10-31T07:46:13.435776+00:00"
     }
   ]
 }
