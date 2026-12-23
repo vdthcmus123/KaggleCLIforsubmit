@@ -86,22 +86,6 @@
       "source_public_score": 0.946,
       "submission_ref": 56768601,
       "submitted_at_utc": "2026-10-02T07:58:53.052692+00:00"
-    },
-    {
-      "competition": "rsna-knee-abnormality-detection",
-      "execution_mode": "competition-code-score-copy-v3",
-      "file_name": "submission.csv",
-      "kernel_ref": "envyy23120093/auto-rsna-knee-abnormality-detection-oh-1483b47545",
-      "kernel_version": "1",
-      "message": "AUTO public kernel ohioboy/rsna-knee-multi-submit-ensac/2 file submission.csv",
-      "pending_reason": "timed out after 1800s waiting for final scoring",
-      "scan_rank": 2,
-      "scoring_status": "pending",
-      "sha256": "6b40e2bc5eebb305667937f41f171399c573038d08cbeede7e2c844980bb33f8",
-      "source_kernel_ref": "ohioboy/rsna-knee-multi-submit-ensac/2",
-      "source_public_score": 0.944,
-      "submission_ref": 60263728,
-      "submitted_at_utc": "2026-12-22T08:07:17.285341+00:00"
     }
   ],
   "rejected_sources": [
@@ -436,6 +420,13 @@
       "rejected_at_utc": "2026-10-31T07:10:01.457249+00:00",
       "sha256": "5dd9febae16c11b76450eecb92bbc67669214f71cdd6edce69ec48a02376d7b4",
       "source_kernel_ref": "matterhorn3838/rsna-raptor-0-955-lb/1"
+    },
+    {
+      "competition": "rsna-knee-abnormality-detection",
+      "execution_mode": "competition-code-score-copy-v3",
+      "reason": "Kernel run failed with status error\nKaggle reported a terminal failure.\nKaggle kernel log tail:\n[{\"stream_name\":\"stderr\",\"time\":7.614930184,\"data\":\"/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.\\n\"}\n,{\"stream_name\":\"stderr\",\"time\":7.6149725759999995,\"data\":\"  _validate(nbdict, ref, version, version_minor, relax_add_props)\\n\"}\n,{\"stream_name\":\"stderr\",\"time\":8.659429584,\"data\":\"0.00s - Debugger warning: It seems that frozen modules are being used, which may\\n\"}\n,{\"stream_name\":\"stderr\",\"time\":8.659466989,\"data\":\"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\\n\"}\n,{\"stream_name\":\"stderr\",\"time\":8.659471088,\"data\":\"0.00s - to python to disable frozen modules.\\n\"}\n,{\"stream_name\":\"stderr\",\"time\":8.659473702,\"data\":\"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\\n\"}\n,{\"stream_name\":\"stderr\",\"time\":9.318310928,\"data\":\"0.00s - Debugger warning: It seems that frozen modules are being used, which may\\n\"}\n,{\"stream_name\":\"stderr\",\"time\":9.318355834,\"data\":\"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\\n\"}\n,{\"stream_name\":\"stderr\",\"time\":9.318361557,\"data\":\"0.00s - to python to disable frozen modules.\\n\"}\n,{\"stream_name\":\"stderr\",\"time\":9.318365266,\"data\":\"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\\n\"}\n,{\"stream_name\":\"stdout\",\"time\":10.484498985,\"data\":\"Kaggle input alias: /tmp/kaggle-input-aliases/05-rsna-runtime-codecs1021 -\\u003e /kaggle/input/datasets/hatsunehitsuzi/rsna-runtime-codecs1021\\n\"}\n,{\"stream_name\":\"stderr\",\"time\":66.871609236,\"data\":\"Traceback (most recent call last):\\n\"}\n,{\"stream_name\":\"stderr\",\"time\":66.872373791,\"data\":\"  File \\\"\\u003cstring\\u003e\\\", line 1, in \\u003cmodule\\u003e\\n\"}\n,{\"stream_name\":\"stderr\",\"time\":66.872406676,\"data\":\"    import sys;import papermill as pm;pm.execute_notebook(\\\"__notebook__.ipynb\\\",\\\"__notebook__.ipynb\\\",progress_bar=False,log_output=True,stdout_file=sys.stdout,stderr_file=sys.stderr,allow_errors=False,timeout=43200)\\n\"}\n,{\"stream_name\":\"stderr\",\"time\":66.872414205,\"data\":\"                                      ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\\n\"}\n,{\"stream_name\":\"stderr\",\"time\":66.872419613,\"data\":\"  File \\\"/usr/local/lib/python3.13/dist-packages/papermill/execute.py\\\", line 131, in execute_notebook\\n\"}\n,{\"stream_name\":\"stderr\",\"time\":66.872424526,\"data\":\"    raise_for_execution_errors(nb, output_path)\\n\"}\n,{\"stream_name\":\"stderr\",\"time\":66.872429224,\"data\":\"    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^\\n\"}\n,{\"stream_name\":\"stderr\",\"time\":66.87243429,\"data\":\"  File \\\"/usr/local/lib/python3.13/dist-packages/papermill/execute.py\\\", line 251, in raise_for_execution_errors\\n\"}\n,{\"stream_name\":\"stderr\",\"time\":66.872439494,\"data\":\"    raise error\\n\"}\n,{\"stream_name\":\"stderr\",\"time\":66.87244405,\"data\":\"papermill.exceptions.PapermillExecutionError: \\n\"}\n,{\"stream_name\":\"stderr\",\"time\":66.872448198,\"data\":\"---------------------------------------------------------------------------\\n\"}\n,{\"stream_name\":\"stderr\",\"time\":66.872452527,\"data\":\"Exception encountered at \\\"In [2]\\\":\\n\"}\n,{\"stream_name\":\"stderr\",\"time\":66.8724568,\"data\":\"---------------------------------------------------------------------------\\n\"}\n,{\"stream_name\":\"stderr\",\"time\":66.872460975,\"data\":\"ValueError                                Traceback (most recent call last)\\n\"}\n,{\"stream_name\":\"stderr\",\"time\":66.872484196,\"data\":\"/tmp/ipykernel_23/3387325194.py in \\u003ccell line: 0\\u003e()\\n\"}\n,{\"stream_name\":\"stderr\",\"time\":66.872487021,\"data\":\"     61 \\n\"}\n,{\"stream_name\":\"stderr\",\"time\":66.872489182,\"data\":\"     62 codec_roots=[pathlib.Path('/tmp/kaggle-input-aliases/05-rsna-runtime-codecs1021'),*pathlib.Path('/kaggle/input').glob('datasets/*/rsna-runtime-codecs1021')];codec_roots=[p for p in codec_roots if p.is_dir()]\\n\"}\n,{\"stream_name\":\"stderr\",\"time\":66.872491657,\"data\":\"---\\u003e 63 if len(codec_roots)!=1:raise ValueError('The exact private codec mount is missing or ambiguous')\\n\"}\n,{\"stream_name\":\"stderr\",\"time\":66.872494167,\"data\":\"     64 codec_root=codec_roots[0]\\n\"}\n,{\"stream_name\":\"stderr\",\"time\":66.872496328,\"data\":\"     65 from independent_inference_driver import verify_assets,mounted_asset_path\\n\"}\n,{\"stream_name\":\"stderr\",\"time\":66.87249858,\"data\":\"\\n\"}\n,{\"stream_name\":\"stderr\",\"time\":66.872500658,\"data\":\"ValueError: The exact private codec mount is missing or ambiguous\\n\"}\n,{\"stream_name\":\"stderr\",\"time\":66.872503444,\"data\":\"\\n\"}\n,{\"stream_name\":\"stderr\",\"time\":69.093120213,\"data\":\"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\\\|'\\n\"}\n,{\"stream_name\":\"stderr\",\"time\":69.093153834,\"data\":\"  cells[i][c] = re.sub('\\\\\\\\\\\\\\\\\\\\|', '|', cell)\\n\"}\n,{\"stream_name\":\"stderr\",\"time\":69.261711064,\"data\":\"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\\\_'\\n\"}\n,{\"stream_name\":\"stderr\",\"time\":69.261735701,\"data\":\"  text = re.sub(r'_', '\\\\_', text) # Escape underscores in display text\\n\"}\n,{\"stream_name\":\"stderr\",\"time\":70.754551967,\"data\":\"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\\n\"}\n,{\"stream_name\":\"stderr\",\"time\":70.83563046,\"data\":\"[NbConvertApp] Writing 41791 bytes to __notebook__.ipynb\\n\"}\n,{\"stream_name\":\"stderr\",\"time\":75.281246648,\"data\":\"[NbConvertApp] Converting notebook __notebook__.ipynb to html\\n\"}\n,{\"stream_name\":\"stderr\",\"time\":75.822213818,\"data\":\"[NbConvertApp] Writing 391758 bytes to __results__.html\\n\"}\n]",
+      "rejected_at_utc": "2026-12-23T07:04:43.587355+00:00",
+      "source_kernel_ref": "hatsunehitsuzi/rsna-full94-input-fixed1022-run/1"
     }
   ],
   "schema_version": 1,
@@ -1933,6 +1924,39 @@
       "source_public_score": 0.922,
       "submission_ref": 57830709,
       "submitted_at_utc": "2026-10-31T07:46:13.435776+00:00"
+    },
+    {
+      "competition": "rsna-knee-abnormality-detection",
+      "execution_mode": "competition-code-score-copy-v3",
+      "file_name": "submission.csv",
+      "kernel_ref": "envyy23120093/auto-rsna-knee-abnormality-detection-oh-1483b47545",
+      "kernel_version": "1",
+      "message": "AUTO public kernel ohioboy/rsna-knee-multi-submit-ensac/2 file submission.csv",
+      "public_score": "0.944",
+      "scan_rank": 2,
+      "scored_at_utc": "2026-12-23T06:57:37.539867+00:00",
+      "scoring_status": "complete",
+      "sha256": "6b40e2bc5eebb305667937f41f171399c573038d08cbeede7e2c844980bb33f8",
+      "source_kernel_ref": "ohioboy/rsna-knee-multi-submit-ensac/2",
+      "source_public_score": 0.944,
+      "submission_ref": 60263728,
+      "submitted_at_utc": "2026-12-22T08:07:17.285341+00:00"
+    },
+    {
+      "competition": "rsna-knee-abnormality-detection",
+      "execution_mode": "competition-code-score-copy-v3",
+      "file_name": "submission.csv",
+      "kernel_ref": "envyy23120093/auto-rsna-knee-abnormality-detection-oh-5ac335c10e",
+      "kernel_version": "1",
+      "message": "AUTO public kernel ohioboy/rsna-knee-multi-submit-rv2/2 file submission.csv",
+      "scan_rank": 5,
+      "scoring_status": "complete",
+      "sha256": "cc9591cc398991d1b1487028d40162b066c62a41f9fc16c9783048da4b7bebc3",
+      "source_file_name": "submission.csv",
+      "source_kernel_ref": "ohioboy/rsna-knee-multi-submit-rv2/2",
+      "source_public_score": 0.94,
+      "submission_ref": 60320499,
+      "submitted_at_utc": "2026-12-23T07:21:29.982782+00:00"
     }
   ]
 }
