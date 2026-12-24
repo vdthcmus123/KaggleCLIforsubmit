@@ -86,6 +86,22 @@
       "source_public_score": 0.946,
       "submission_ref": 56768601,
       "submitted_at_utc": "2026-10-02T07:58:53.052692+00:00"
+    },
+    {
+      "competition": "rsna-knee-abnormality-detection",
+      "execution_mode": "competition-code-score-copy-v3",
+      "file_name": "submission.csv",
+      "kernel_ref": "envyy23120093/auto-rsna-knee-abnormality-detection-ja-2f3774c6cc",
+      "kernel_version": "1",
+      "message": "AUTO public kernel jaisoni1/notebook945df22319/8 file submission.csv",
+      "pending_reason": "timed out after 1800s waiting for final scoring",
+      "scan_rank": 6,
+      "scoring_status": "pending",
+      "sha256": "ca269e22b2b7e8b6b553d0a0337512a9b597356da82e59728c4c2a58bc1a50a1",
+      "source_kernel_ref": "jaisoni1/notebook945df22319/8",
+      "source_public_score": 0.548,
+      "submission_ref": 60381017,
+      "submitted_at_utc": "2026-12-24T07:53:45.674289+00:00"
     }
   ],
   "rejected_sources": [
