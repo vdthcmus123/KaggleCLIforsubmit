@@ -68,6 +68,22 @@
       "source_public_score": 0.955,
       "submission_ref": 57618690,
       "submitted_at_utc": "2026-10-25T06:21:22.104007+00:00"
+    },
+    {
+      "competition": "rsna-knee-abnormality-detection",
+      "execution_mode": "competition-code-score-copy-v3",
+      "file_name": "submission.csv",
+      "kernel_ref": "envyy23120093/auto-rsna-knee-abnormality-detection-ab-1e22290f47",
+      "kernel_version": "1",
+      "message": "AUTO public kernel abdelghanicharouiti/503th-rsna-knee-s94-3/1 file submission.csv",
+      "scan_rank": 12,
+      "scoring_error": "Your submission notebook exceeded the allowed runtime. Review the competition's Code Requirements page for the time limits. Note that the hidden dataset can be larger/smaller/different than the public dataset.",
+      "scoring_status": "complete",
+      "sha256": "3ba4e49e51ecaf6edbdedb8495d32bae0e9d12f393a641ac473eeaf57e957059",
+      "source_kernel_ref": "abdelghanicharouiti/503th-rsna-knee-s94-3/1",
+      "source_public_score": 0.958,
+      "submission_ref": 60438441,
+      "submitted_at_utc": "2026-12-25T09:43:35.305075+00:00"
     }
   ],
   "pending_submissions": [
@@ -86,22 +102,6 @@
       "source_public_score": 0.946,
       "submission_ref": 56768601,
       "submitted_at_utc": "2026-10-02T07:58:53.052692+00:00"
-    },
-    {
-      "competition": "rsna-knee-abnormality-detection",
-      "execution_mode": "competition-code-score-copy-v3",
-      "file_name": "submission.csv",
-      "kernel_ref": "envyy23120093/auto-rsna-knee-abnormality-detection-ab-1e22290f47",
-      "kernel_version": "1",
-      "message": "AUTO public kernel abdelghanicharouiti/503th-rsna-knee-s94-3/1 file submission.csv",
-      "pending_reason": "timed out after 1800s waiting for final scoring",
-      "scan_rank": 12,
-      "scoring_status": "pending",
-      "sha256": "3ba4e49e51ecaf6edbdedb8495d32bae0e9d12f393a641ac473eeaf57e957059",
-      "source_kernel_ref": "abdelghanicharouiti/503th-rsna-knee-s94-3/1",
-      "source_public_score": 0.958,
-      "submission_ref": 60438441,
-      "submitted_at_utc": "2026-12-25T09:43:35.305075+00:00"
     }
   ],
   "rejected_sources": [
